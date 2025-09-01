@@ -1,13 +1,12 @@
 APIs:
 
-Facts Random: https://catfact.ninja/fact
+Random kitty facts: https://catfact.ninja/fact
 
-Imagen random: https://cataas.com/cat/says/hello
+Random kitty pictures: https://cataas.com/cat
 
-https://cataas.com/cat/says/hello?json=true
+https://cataas.com/cat/says/hello?json=true ; Will return a random cat saying hello.
 
-Recupera un hecho aleatorio de gatos de la primera API
+I used both APIs to learn how to get data from an API using React and using that data with basic hooks (useEffect and useState) to create the application.
 
-Recuperar la primera palabra del hecho
 
-Muestra una imagen de un gato con la primera palabra.
+
